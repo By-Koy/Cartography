@@ -1,3 +1,13 @@
+:root {
+    --cursor-default: url("Assets/Cursors/back5.png");
+    --cursor-zoom: url("Assets/Cursors/back6.png");
+    --cursor-pointer: url("Assets/Cursors/back20.png");
+    --cursor-grab: url("Assets/Cursors/back23.png");
+    --cursor-grabing: url("Assets/Cursors/back21.png");
+
+    cursor: var(--cursor-default), default;
+}
+
 body {
     margin: 0;
     background-color: #396d24;
@@ -24,8 +34,9 @@ body {
     border-style: solid;
 }
 
-.drawer {
+.object {
     position: absolute;
+    cursor: var(--cursor-zoom), zoom-in;
     top: 0;
     left: 0;
     box-sizing: border-box;
@@ -38,10 +49,44 @@ body {
     z-index: 0;
 }
 
-.object {
+.rock {
     position: absolute;
-    width: 80px;
-    height: 80px;
-    background-image: url("candy.png");
+    width: 50px;
+    height: 50px;
+    background-image: url("Assets/img/rock.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: var(--cursor-grab), grab;
     z-index: 2;
+}
+
+#photo-rock {
+    top: 30px;
+    left: 100px;
+}
+
+#note-rock {
+    top: 60px;
+    right: 50px;
+}
+
+#bench-rock {
+    bottom: 20px;
+    left: 60px;
+}
+
+#screenshot-rock {
+    bottom: 30px;
+    left: 48%;
+}
+
+#quote-rock {
+    bottom: 80px;
+    right: 200px;
+}
+
+#cookie-rock {
+    bottom: 50%;
+    left: 35%;
 }
