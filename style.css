@@ -3,7 +3,7 @@
     --cursor-zoom: url("Assets/Cursors/back6.png");
     --cursor-pointer: url("Assets/Cursors/back20.png");
     --cursor-grab: url("Assets/Cursors/back23.png");
-    --cursor-grabing: url("Assets/Cursors/back21.png");
+    --cursor-grabbing: url("Assets/Cursors/back21.png");
 
     cursor: var(--cursor-default), default;
 }
@@ -18,10 +18,21 @@ body {
     overflow: hidden;
 }
 
-.stage {
+#stage {
     position: relative;
     width: 708px;
     height: 408px;
+}
+
+#break {
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    padding: 0;
+    z-index: 999;
 }
 
 .desk {
@@ -37,15 +48,13 @@ body {
 .object {
     position: absolute;
     cursor: var(--cursor-zoom), zoom-in;
-    top: 0;
-    left: 0;
     box-sizing: border-box;
-    width: 300px;
-    height: 150px;
-    background-color: #cccccccc;
-    border-radius: 4px;
-    border-color: #800808;
-    border-style: solid;
+    width: 80px;
+    height: 80px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0;
     z-index: 0;
 }
 
@@ -61,32 +70,46 @@ body {
     z-index: 2;
 }
 
-#photo-rock {
+#photo {
     top: 30px;
     left: 100px;
 }
 
-#note-rock {
+#photo-obj {
+    top: 30px;
+    left: 100px;
+    background-image: url(Assets/img/photo.jpeg);
+}
+
+#note {
     top: 60px;
     right: 50px;
 }
 
-#bench-rock {
-    bottom: 20px;
-    left: 60px;
+#note-obj {
+    top: 60px;
+    right: 50px;
+    background-image: url(Assets/img/note.jpeg);
 }
 
-#screenshot-rock {
-    bottom: 30px;
-    left: 48%;
+#screenshot {
+    top: 200px;
+    left: 38%;
 }
 
-#quote-rock {
+#screenshot-obj {
+    top: 200px;
+    left: 38%;
+    background-image: url("Assets/img/screenshot.gif");
+}
+
+#quote {
     bottom: 80px;
     right: 200px;
 }
 
-#cookie-rock {
-    bottom: 50%;
-    left: 35%;
+#quote-obj {
+    bottom: 80px;
+    right: 200px;
+    background-image: url(Assets/img/quote.png);
 }

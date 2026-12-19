@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="dialStyle.css">
         <link rel="stylesheet" href="style.css">
         <link rel="icon" type="image/png" href="Assets/img/cookie.png">
         <title>Cartography</title>
@@ -10,23 +11,26 @@
     </head>
 
     <body>
-        <div class="stage">
+        <div id="stage">
             <div class="desk" style="z-index: 1;">
-                <div class="rock" id="photo-rock"></div>
-                <div class="rock" id="note-rock"></div>
-                <div class="rock" id="bench-rock"></div>
-                <div class="rock" id="screenshot-rock"></div>
-                <div class="rock" id="quote-rock"></div>
-                <div class="rock" id="cookie-rock"></div>
+                <div class="rock" id="photo"></div>
+                <div class="rock" id="note"></div>
+                <div class="rock" id="screenshot"></div>
+                <div class="rock" id="quote"></div>
             </div>
-            <div class="object" id="photo"></div>
-            <div class="object" id="note"></div>
-            <div class="object" id="bench"></div>
-            <div class="object" id="cookie"></div>
-            <div class="object" id="screenshot"></div>
-            <div class="object" id="quote"></div>
-        </div>
+            <div class="object" id="photo-obj"></div>
+            <div class="object" id="note-obj"></div>
+            <div class="object" id="screenshot-obj"></div>
+            <div class="object" id="quote-obj"></div>
 
+            <div class="Dial" id="break">
+                <div class="Mask">
+                    <div class="Circle"></div>
+                    <div class="Circle"></div>
+                </div>
+            </div>
+        </div>
         <script src="script.js"></script>
+        <script src="dialControl.js"></script>
     </body>
 </html>
